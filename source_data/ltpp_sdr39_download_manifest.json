@@ -1,0 +1,68 @@
+{
+  "_citation": "Long Term Pavement Performance InfoPave, \"SDR 39 - September, 2025\", Standard Data Release. https://infopave.fhwa.dot.gov/Data/StandardDataRelease",
+  "_release": "SDR 39, September 2025",
+  "administration": {
+    "bytes": 1897019,
+    "description": "Administration, including section coordinates",
+    "retrieved": "2026-08-25",
+    "sha256": "6628e05356afbda58ddde1a18f368cf39c8e795162c03bacb788c8cdb418d180",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Climate/SDR39 - ADMINISTRATION.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3290"
+  },
+  "annual_traffic_al_ms": {
+    "bytes": 41003956,
+    "description": "Annual traffic, states AL to MS",
+    "retrieved": "2026-08-25",
+    "sha256": "a8759955fc19af41d584b6e58ed75e7d5da0a9cb59ef6e1b38e9935c898a8eaa",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Traffic/SDR39 - ANNUAL_TRAFFIC_AL_MS.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3244"
+  },
+  "annual_traffic_mo_sk": {
+    "bytes": 43358823,
+    "description": "Annual traffic, states MO to SK",
+    "retrieved": "2026-08-25",
+    "sha256": "f49dc826b5b7185e111b8680b341750ed9e7681fab012654e7a7e5ec39dd10e4",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Traffic/SDR39 - ANNUAL_TRAFFIC_MO_SK.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3245"
+  },
+  "inventory": {
+    "bytes": 1821323,
+    "description": "Inventory, including route and section description",
+    "retrieved": "2026-08-25",
+    "sha256": "8b8d85f78ac82ea6b1c7113608f884e2f3485a273836eddeabc9e10d9cd8b2c4",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Pavement Structure and Construction/SDR39 - INVENTORY.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3272"
+  },
+  "monthly_gvw_al_co": {
+    "bytes": 28133914,
+    "description": "Monthly gross vehicle weight, AL to CO",
+    "retrieved": "2026-08-25",
+    "sha256": "c68fbd1dcf1def1d0bcc185f99c181f2643d652bcfcb865ef3494938997462fe",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Traffic/SDR39 - MONTHLY_GVW_AL_CO.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3268"
+  },
+  "monthly_gvw_ct_mo": {
+    "bytes": 28608618,
+    "description": "Monthly gross vehicle weight, CT to MO",
+    "retrieved": "2026-08-25",
+    "sha256": "d946f2422c6b8c4b0d616ac9c2f5c035ae9c7ed02e2f437a6e9d334a8a237ca5",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Traffic/SDR39 - MONTHLY_GVW_CT_MO.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3247"
+  },
+  "monthly_gvw_mt_ut": {
+    "bytes": 27110436,
+    "description": "Monthly gross vehicle weight, MT to UT",
+    "retrieved": "2026-08-25",
+    "sha256": "a0b404902a40904446e582e3ea01d3e99e48dd27b4661ccc5bb0b44d0ee915a1",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Traffic/SDR39 - MONTHLY_GVW_MT_UT.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3297"
+  },
+  "monthly_gvw_vt_sk": {
+    "bytes": 27631440,
+    "description": "Monthly gross vehicle weight, VT to SK",
+    "retrieved": "2026-08-25",
+    "sha256": "44e579ef853f73c1b4fc1c4b38b0eeaa73d40dce078fbd4a05f1a647c5fb6eb2",
+    "source": "https://du993ylnpbddg.cloudfront.net/SDR/39/By_Volume/Traffic/SDR39 - MONTHLY_GVW_VT_SK.zip",
+    "tracker": "https://infopave.fhwa.dot.gov/DownloadTracker/SDR/Volume/3248"
+  }
+}

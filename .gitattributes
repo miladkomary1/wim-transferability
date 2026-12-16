@@ -1,0 +1,2 @@
+# The export writes LF. Normalise so a re-export never shows phantom changes.
+* text=auto eol=lf

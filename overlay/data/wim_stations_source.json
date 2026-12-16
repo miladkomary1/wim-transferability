@@ -1,0 +1,21 @@
+{
+  "service": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Weigh_in_Motion_Stations/FeatureServer/0",
+  "layer_name": "Weigh-in-Motion (WIM) Stations",
+  "description": "The Weigh-in-Motion (WIM) Stations dataset was updated on December 31, 2024 from the Federal Highway Administration (FHWA), with attribute data from the end of calendar year 2024 and is part of the U.S. Department of Transportation (USDOT)/Bureau of Transportation Statistics (BTS) National Transportation Atlas Database (NTAD). The data included in this database is provided by the Federal Highway Administration (FHWA) for Weigh-in-Motion (WIM), and can be found via the FHWA Weight Station Map (https://doi.org/10.21949/7e9e-gw75). WIM is a primary technology used for monitoring vehicle weights a",
+  "retrieved": "2026-08-24",
+  "station_count": 763,
+  "fields": [
+    "OBJECTID",
+    "latitude",
+    "longitude",
+    "functional_class",
+    "state",
+    "station_id",
+    "State_FIPS",
+    "Concat_ID",
+    "Counts_Year",
+    "Sum_Weight_Year",
+    "Num_Days_Active"
+  ],
+  "coordinate_disagreements": 0
+}

@@ -1,0 +1,314 @@
+{
+  "AK": {
+    "bytes": 679875,
+    "retrieved": "2026-08-24",
+    "sha256": "4b3eafa0b70edaf7168bfff0be067b06e8d0dbbf1bcb748d4571ab787f492522",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/AK25.txt"
+  },
+  "AL": {
+    "bytes": 6925722,
+    "retrieved": "2026-08-24",
+    "sha256": "b13bd30e1f39be7d503a77266d3bd9f9895c1dbcc3aad3de65a232ed849d705d",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/AL25.txt"
+  },
+  "AR": {
+    "bytes": 5483893,
+    "retrieved": "2026-08-24",
+    "sha256": "54d593f8ffa14813e0b2f8942dd237a80b948f06038ad5793dd17c0465c0e7e8",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/AR25.txt"
+  },
+  "AZ": {
+    "bytes": 3457881,
+    "retrieved": "2026-08-24",
+    "sha256": "8aeeca20ea631ebbfdaf31d3ddc753cba8378cc7c889740716af9d71618f5b2c",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/AZ25.txt"
+  },
+  "CA": {
+    "bytes": 10710461,
+    "retrieved": "2026-08-24",
+    "sha256": "6f9cf692cd82ff9ad57579e3f746bdfc55126882933b3d0e2815dabe6cb465f5",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/CA25.txt"
+  },
+  "CO": {
+    "bytes": 3748998,
+    "retrieved": "2026-08-24",
+    "sha256": "2003757637aa933c06db36bdc1a9291ef4e034adcd41a6bacc01322a7e5cf573",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/CO25.txt"
+  },
+  "CT": {
+    "bytes": 1796799,
+    "retrieved": "2026-08-24",
+    "sha256": "37d7f6062b4932d16de3f3e76564ed0ad90636535c1365a1c9c57f71c96cb651",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/CT25.txt"
+  },
+  "DC": {
+    "bytes": 113000,
+    "retrieved": "2026-08-24",
+    "sha256": "d6f9c4262e82fe3a72c347fa1c823e16f4ab2d01589727f25925a9ec790f775d",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/DC25.txt"
+  },
+  "DE": {
+    "bytes": 362378,
+    "retrieved": "2026-08-24",
+    "sha256": "2e295c61375e217ba859f670ec45287f0e9f1183bd4f8e1ccaafedf66e1b71fd",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/DE25.txt"
+  },
+  "FL": {
+    "bytes": 5556868,
+    "retrieved": "2026-08-24",
+    "sha256": "a1dfb725b8e9d792197861e0ac1359149202cb65e978b590b69f222156dd3ac8",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/FL25.txt"
+  },
+  "GA": {
+    "bytes": 6376435,
+    "retrieved": "2026-08-24",
+    "sha256": "9747010a57fe9653105aa618087a57eb1bff4209b835e5071a911d5321d063d0",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/GA25.txt"
+  },
+  "HI": {
+    "bytes": 499504,
+    "retrieved": "2026-08-24",
+    "sha256": "7ecb611d1a38eb4fc65d610b8a20ad1c8c163634d4ea6d773032fa769c336a55",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/HI25.txt"
+  },
+  "IA": {
+    "bytes": 9332482,
+    "retrieved": "2026-08-24",
+    "sha256": "84bbabffe098021d81d6113e2260bb89d78f9e7919e9dec238886e69b375314c",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/IA25.txt"
+  },
+  "ID": {
+    "bytes": 1918579,
+    "retrieved": "2026-08-24",
+    "sha256": "129d7ee6b5e26675012ebb3a5998021f2741d5e908ceab54bdc5fc85d22aba26",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/ID25.txt"
+  },
+  "IL": {
+    "bytes": 10777438,
+    "retrieved": "2026-08-24",
+    "sha256": "7394e04699d11f0bf5796c8798dddc498f62974f0ad8357d2f00e488f85db399",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/IL25.txt"
+  },
+  "IN": {
+    "bytes": 7887641,
+    "retrieved": "2026-08-24",
+    "sha256": "44490df7e113e7340f85fc01ad003776e30a10545d37d141e9c32e1ff368566f",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/IN25.txt"
+  },
+  "KS": {
+    "bytes": 10053840,
+    "retrieved": "2026-08-24",
+    "sha256": "15ebd600f697a431c0a092f6fd584c4b88305e7174869e5578bfb0f1119078d1",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/KS25.txt"
+  },
+  "KY": {
+    "bytes": 5937537,
+    "retrieved": "2026-08-24",
+    "sha256": "f0037296592d676ab5f096ad61b7e60d9b24776035e88b4b66651f66adaff41c",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/KY25.txt"
+  },
+  "LA": {
+    "bytes": 5186736,
+    "retrieved": "2026-08-24",
+    "sha256": "4c35a7e77292fbb71f7fc9de0b43947b07503ddfdddc3064f3265eb3855c5244",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/LA25.txt"
+  },
+  "MA": {
+    "bytes": 2348530,
+    "retrieved": "2026-08-24",
+    "sha256": "17922cf9fd35fb103808afd588d667c002189bd1e089e41c32027f874738b7b5",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MA25.txt"
+  },
+  "MD": {
+    "bytes": 2309614,
+    "retrieved": "2026-08-24",
+    "sha256": "4603144b1d5eafa5c38f575ae6e906fc94b877138ea058909a82caf1e2fa6b40",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MD25.txt"
+  },
+  "ME": {
+    "bytes": 1073462,
+    "retrieved": "2026-08-24",
+    "sha256": "9aa257d732254834a1cdb4b464701343594da38f5add7d418b319be773e105f9",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/ME25.txt"
+  },
+  "MI": {
+    "bytes": 4705978,
+    "retrieved": "2026-08-24",
+    "sha256": "34ace0463a50e03fa25d60b215f776c4016455ef256dc9712e1d7a9c31808d02",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MI25.txt"
+  },
+  "MN": {
+    "bytes": 5342357,
+    "retrieved": "reused",
+    "sha256": "ded200277b3e6e3accbcd97acb2a4a65ffe0ee29fc861f9419808e10da53ca82",
+    "source": "taken from a local cache, originally https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MN25.txt"
+  },
+  "MO": {
+    "bytes": 9819638,
+    "retrieved": "2026-08-24",
+    "sha256": "ced162258d17718a133e75a75a4b18c8f793426f8af2f4dc4d9f1ceddbb08dae",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MO25.txt"
+  },
+  "MS": {
+    "bytes": 6843728,
+    "retrieved": "2026-08-24",
+    "sha256": "9aa6d3dd8fd7d9344c01dd26738e053ca9f035f7bfd608e6cf13d94280fe509e",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MS25.txt"
+  },
+  "MT": {
+    "bytes": 2108007,
+    "retrieved": "2026-08-24",
+    "sha256": "cb408160f71b37c070eb98959453229c364817721df820b2a8c2ef98dda0d8d7",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/MT25.txt"
+  },
+  "NC": {
+    "bytes": 7661852,
+    "retrieved": "2026-08-24",
+    "sha256": "635d77588bad655de619ae23d288fb64fbf128db878e0cd2a3c1a575dd6a359d",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NC25.txt"
+  },
+  "ND": {
+    "bytes": 1734504,
+    "retrieved": "2026-08-24",
+    "sha256": "92d89e30e894042cda6ef664ddcb3120264f928e4b9908e31fc0fddb125cb0d0",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/ND25.txt"
+  },
+  "NE": {
+    "bytes": 6200849,
+    "retrieved": "2026-08-24",
+    "sha256": "7baad78363cc2e43167c82e556eb175d765005bff8c96587125bcd27dd11926b",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NE25.txt"
+  },
+  "NH": {
+    "bytes": 1089364,
+    "retrieved": "2026-08-24",
+    "sha256": "5c9ddd980e618753e2eb38be4fe16efc4d7cecd347684f20630ec5c17eec79b7",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NH25.txt"
+  },
+  "NJ": {
+    "bytes": 2901317,
+    "retrieved": "2026-08-24",
+    "sha256": "88d40b94c4ada27ffe159601fb206170014f01bfd7e59098b3f0e1aba2d5e6ee",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NJ25.txt"
+  },
+  "NM": {
+    "bytes": 1688759,
+    "retrieved": "2026-08-24",
+    "sha256": "8a162eee30ef7f3b8483541c1c8bc41e87429685c9fcb1175fda61f8aa15398f",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NM25.txt"
+  },
+  "NV": {
+    "bytes": 865430,
+    "retrieved": "2026-08-24",
+    "sha256": "35036d0cfce87013fe055f52a15131855b5bf9c2f6a7c3ee8e87e3b9eafb3f5c",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NV25.txt"
+  },
+  "NY": {
+    "bytes": 7607963,
+    "retrieved": "2026-08-24",
+    "sha256": "21a7c9a893267647470d10c9a567a5efd132bcb3c5ad73ad5e1995d5ccab4814",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/NY25.txt"
+  },
+  "OH": {
+    "bytes": 11000510,
+    "retrieved": "reused",
+    "sha256": "1950f62ab0105a1ece952b2bd5a319374e4fd60e65517c048fee7a7d71e8059e",
+    "source": "taken from a local cache, originally https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/OH25.txt"
+  },
+  "OK": {
+    "bytes": 9375768,
+    "retrieved": "2026-08-24",
+    "sha256": "59d231ce78711d0a08106bce22adb552e26f075b5695de92783d7beef4372877",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/OK25.txt"
+  },
+  "OR": {
+    "bytes": 3485264,
+    "retrieved": "2026-08-24",
+    "sha256": "02eca264ab4094462cd2877c8c1bf06227fb7a920343fa9cb62f87d353119d42",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/OR25.txt"
+  },
+  "PA": {
+    "bytes": 9750963,
+    "retrieved": "reused",
+    "sha256": "db17af0cc5f4585ef9efd9f3129800f2ba07dd617cac4e370f5483d196f67005",
+    "source": "taken from a local cache, originally https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/PA25.txt"
+  },
+  "PR": {
+    "bytes": 1022489,
+    "retrieved": "2026-08-24",
+    "sha256": "5558477fb69596c4e7d988d4670334877854ebdb0df4bf87069be9293fbdceb7",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/PR25.txt"
+  },
+  "RI": {
+    "bytes": 345053,
+    "retrieved": "2026-08-24",
+    "sha256": "d94b177f816576d5421769f0ac3bba602af395d163f4159cdc5f4371b7d431dd",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/RI25.txt"
+  },
+  "SC": {
+    "bytes": 3908587,
+    "retrieved": "2026-08-24",
+    "sha256": "8933a337e99af05e9a428b9496b1f0b38746e2e409baf2720705bf141cfcca29",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/SC25.txt"
+  },
+  "SD": {
+    "bytes": 2328831,
+    "retrieved": "2026-08-24",
+    "sha256": "3a017020b586583b46b143d6fe7c9cf4cf95e93f19c48e18ae483d380c4cded5",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/SD25.txt"
+  },
+  "TN": {
+    "bytes": 8407539,
+    "retrieved": "2026-08-24",
+    "sha256": "b619806408bdc2ceeb93084e6ce85c0d4f15fa1054c396a8b62dfff2678f06ed",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/TN25.txt"
+  },
+  "TX": {
+    "bytes": 23235936,
+    "retrieved": "reused",
+    "sha256": "93d66d3a526daef23fe6d94265a61372e246224ce4d5162f377db0344071a1f2",
+    "source": "taken from a local cache, originally https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/TX25.txt"
+  },
+  "UT": {
+    "bytes": 1340029,
+    "retrieved": "2026-08-24",
+    "sha256": "90b200f6be9dcaec86a7ac3519e124e05226636989af31a854a9190ac6486787",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/UT25.txt"
+  },
+  "VA": {
+    "bytes": 6083833,
+    "retrieved": "2026-08-24",
+    "sha256": "98b5adfb2be9d19cc79c5c97a505864f850b21d177ffb9693ce84c2146c0679c",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/VA25.txt"
+  },
+  "VT": {
+    "bytes": 1195451,
+    "retrieved": "2026-08-24",
+    "sha256": "42b01b4956b85336e9ef6a8414c745e6fa675d521314706b968b5144386276b0",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/VT25.txt"
+  },
+  "WA": {
+    "bytes": 3573456,
+    "retrieved": "2026-08-24",
+    "sha256": "68309c7c64a240a798aeb6b77b545b3e0ce24c97ddefeaa0be843d090b74744c",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/WA25.txt"
+  },
+  "WI": {
+    "bytes": 6012427,
+    "retrieved": "reused",
+    "sha256": "c10494255d8c4bcb1601569021735e73eb4fcb66f36ef94d4fa7701d46519d3c",
+    "source": "taken from a local cache, originally https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/WI25.txt"
+  },
+  "WV": {
+    "bytes": 3065334,
+    "retrieved": "2026-08-24",
+    "sha256": "afc983273d7fb620c6fa0383a6b6d0471a1db54b871c2c0c55f19a4e45fac4db",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/WV25.txt"
+  },
+  "WY": {
+    "bytes": 1302364,
+    "retrieved": "2026-08-24",
+    "sha256": "ce3bcc18d73a61b464cc5eb1a79cc885d46f08d4d53233ad3d9357acb4d28235",
+    "source": "https://www.fhwa.dot.gov/bridge/nbi/2025/delimited/WY25.txt"
+  }
+}

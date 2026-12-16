@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Public source data: downloaded by the user from the sources in README.md and
+# checked against source_data/*_download_manifest.json. Not redistributed here.
+source_data/LTPP_SDR39/
+overlay/data/nbi/
+
+# Written by the scripts. Results are not stored in this repository.
+Analysis_Code/cache/*.pkl
+Analysis_Code/cache/*.parquet
+Analysis_Code/outputs/*.json
+Analysis_Code/outputs/*.md
+overlay/outputs/
+Figures/*.pdf
+Figures/*.png
+outputs_reference/
